@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Contact modern-bootstrap-ui through a modern Bootstrap 5 contact page with a polished form and business-style layout."
+    />
+    <title>modern-bootstrap-ui | Contact</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+      <div class="container py-3">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+          <span class="brand-mark">M</span>
+          <span>modern-bootstrap-ui</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link" href="index.html">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="about.html">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="contact.html"
+                >Contact</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <main>
+      <section class="section-shell hero-section">
+        <div class="container">
+          <div class="text-center mb-5 mx-auto section-heading" style="max-width: 44rem;">
+            <p class="text-uppercase text-primary fw-semibold mb-2">Contact</p>
+            <h1 class="section-title mb-3">Send a message through a clean business-style contact page.</h1>
+            <p class="section-subtitle mb-0">The form is grouped, spacious, and easy to use on mobile devices, tablets, and desktops.</p>
+          </div>
+          <div class="row g-4 align-items-stretch">
+            <div class="col-lg-4">
+              <div class="contact-card contact-side p-4 p-md-5 h-100">
+                <span class="badge rounded-pill hero-badge mb-3 px-3 py-2">Business contact</span>
+                <h2 class="h4 fw-bold mb-3">Let’s talk about your next project</h2>
+                <p class="text-muted-custom mb-4">This contact section mirrors the kind of polished layout you would expect on a company website.</p>
+                <div class="contact-list d-grid gap-3">
+                  <div class="contact-item rounded-4 bg-white p-3 shadow-sm">
+                    <div class="d-flex align-items-start gap-3">
+                      <div class="contact-icon"><i class="bi bi-envelope-fill"></i></div>
+                      <div>
+                        <div class="fw-semibold">Email</div>
+                        <div class="text-muted-custom">hello@modern-bootstrap-ui.com</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="contact-item rounded-4 bg-white p-3 shadow-sm">
+                    <div class="d-flex align-items-start gap-3">
+                      <div class="contact-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                      <div>
+                        <div class="fw-semibold">Office</div>
+                        <div class="text-muted-custom">Remote-first creative studio</div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="contact-item rounded-4 bg-white p-3 shadow-sm">
+                    <div class="d-flex align-items-start gap-3">
+                      <div class="contact-icon"><i class="bi bi-clock-fill"></i></div>
+                      <div>
+                        <div class="fw-semibold">Response time</div>
+                        <div class="text-muted-custom">Usually within 1 business day</div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-8">
+              <div class="contact-card contact-form-panel p-4 p-md-5 h-100">
+                <form class="needs-validation" novalidate>
+                  <div class="row g-3">
+                    <div class="col-md-6">
+                      <label for="name" class="form-label">Name</label>
+                      <input
+                        type="text"
+                        class="form-control form-control-lg"
+                        id="name"
+                        placeholder="Your name"
+                        required
+                      />
+                      <div class="invalid-feedback">Please enter your name.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="email" class="form-label">Email</label>
+                      <input
+                        type="email"
+                        class="form-control form-control-lg"
+                        id="email"
+                        placeholder="name@example.com"
+                        required
+                      />
+                      <div class="invalid-feedback">Please enter a valid email address.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="subject" class="form-label">Subject</label>
+                      <select class="form-select form-select-lg" id="subject" required>
+                        <option value="" selected disabled>Select a topic</option>
+                        <option>Website redesign</option>
+                        <option>Internship project review</option>
+                        <option>General enquiry</option>
+                      </select>
+                      <div class="invalid-feedback">Please choose a subject.</div>
+                    </div>
+                    <div class="col-md-6">
+                      <label for="budget" class="form-label">Project size</label>
+                      <select class="form-select form-select-lg" id="budget" required>
+                        <option value="" selected disabled>Choose an option</option>
+                        <option>Small website</option>
+                        <option>Multi-page redesign</option>
+                        <option>UI refresh</option>
+                      </select>
+                      <div class="invalid-feedback">Please choose a project size.</div>
+                    </div>
+                    <div class="col-12">
+                      <label for="message" class="form-label">Message</label>
+                      <textarea
+                        class="form-control"
+                        id="message"
+                        rows="7"
+                        placeholder="Write your message here"
+                        required
+                      ></textarea>
+                      <div class="invalid-feedback">Please enter a message.</div>
+                    </div>
+                    <div class="col-12 d-flex flex-column flex-sm-row justify-content-sm-between align-items-sm-center gap-3 pt-2">
+                      <small class="text-muted-custom">We usually reply within one working day.</small>
+                      <button type="submit" class="btn btn-brand btn-lg text-white px-4">
+                        <i class="bi bi-send-fill me-2"></i>Submit message
+                      </button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer py-4 mt-5">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3">
+        <p class="mb-0">&copy; 2026 modern-bootstrap-ui. All rights reserved.</p>
+        <div class="d-flex flex-wrap gap-3">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+        </div>
+      </div>
+    </footer>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    ></script>
+    <script>
+      (() => {
+        const forms = document.querySelectorAll(".needs-validation");
+        Array.from(forms).forEach((form) => {
+          form.addEventListener(
+            "submit",
+            (event) => {
+              if (!form.checkValidity()) {
+                event.preventDefault();
+                event.stopPropagation();
+              }
+              form.classList.add("was-validated");
+            },
+            false,
+          );
+        });
+      })();
+    </script>
+  </body>
+</html>
