@@ -103,9 +103,8 @@ This project helped me better understand how Bootstrap can be used beyond defaul
 
 ## Deployment
 
-- **GitHub Repository:** _Add your repository link here_
-- **Live Demo:** _Add your live demo link here_
-
+- **GitHub Repository:** [https://github.com/SRINIDHI1325/modern-bootstrap-ui]
+- **Live Demo:** [https://srinidhi1325.github.io/modern-bootstrap-ui/]
 ## Author
 
 **Srinidhi S**
